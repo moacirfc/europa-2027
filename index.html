@@ -109,6 +109,7 @@
     <button class="tab-btn" onclick="switchTab('tab-planejamento')">🗺️ Planejamento & Próximos Itens</button>
     <button class="tab-btn" onclick="switchTab('tab-roteiro-paris')">🥐 Roteiro Paris & Igrejas (5 Dias)</button>
     <button class="tab-btn" onclick="switchTab('tab-roteiro-italia')">🇮🇹 Roteiro Itália, Fé & Assis (10 Dias)</button>
+    <button class="tab-btn" onclick="switchTab('tab-clima')">⛅ Previsão do Tempo & Mala (Primavera 2027)</button>
   </div>
 
   <!-- TAB 1: VISÃO GERAL -->
@@ -1493,6 +1494,289 @@
             </tr>
           </tbody>
         </table>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- TAB 8: CLIMA, PREVISÃO & GUIA DE MALA -->
+  <div id="tab-clima" class="tab-content">
+    
+    <!-- Hero Banner Clima -->
+    <div style="background: linear-gradient(135deg, #0284c7 0%, #0369a1 50%, #1e3a8a 100%); border-radius: 12px; padding: 24px; color: white; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(2, 132, 199, 0.25);">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px;">
+        <div>
+          <span class="pill" style="background: rgba(255, 255, 255, 0.25); color: white; font-weight: 700; font-size: 11px; margin-bottom: 8px; display: inline-block;">
+            20/04 A 06/05/2027 — 16 DIAS • PLENA PRIMAVERA EUROPEIA
+          </span>
+          <h2 style="margin: 6px 0 6px 0; font-size: 24px; color: white;">⛅ Previsão do Tempo, Clima & Guia de Mala</h2>
+          <p style="margin: 0; color: #e0f2fe; font-size: 14px; max-width: 800px; line-height: 1.5;">
+            A época mais perfeita do ano para viajar pela França e Itália! Cidades floridas, ar fresco, dias longos com <strong>quase 14 horas de luz natural</strong> e sem o calor escaldante do verão de julho nem o frio congelante do inverno.
+          </p>
+        </div>
+        <div style="text-align: right;">
+          <span class="pill" style="background: #fef08a; color: #854d0e; font-weight: 800; font-size: 13px; padding: 8px 16px;">
+            🌸 ÉPOCA PADRÃO-OURO
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 Pilares da Primavera Européia -->
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-bottom: 24px;">
+      <div class="card" style="border-left: 4px solid #38bdf8; padding: 16px;">
+        <div style="font-size: 24px; margin-bottom: 6px;">☀️</div>
+        <div style="font-weight: 700; color: #0369a1; font-size: 15px; margin-bottom: 4px;">Dias Longos e Iluminados</div>
+        <div style="font-size: 13px; color: #475569; line-height: 1.5;">
+          O sol nasce às <strong>06h15 / 06h45</strong> e só se põe após as <strong>20h30 / 20h50</strong>! Vocês terão quase 14 horas e meia de luz do dia para passear com calma, tirar fotos radiantes e jantar ao ar livre com o céu ainda claro.
+        </div>
+      </div>
+
+      <div class="card" style="border-left: 4px solid #10b981; padding: 16px;">
+        <div style="font-size: 24px; margin-bottom: 6px;">🌡️</div>
+        <div style="font-weight: 700; color: #047857; font-size: 15px; margin-bottom: 4px;">Temperaturas Equilibradas (8°C a 24°C)</div>
+        <div style="font-size: 13px; color: #475569; line-height: 1.5;">
+          Manhãs e noites frescas (8°C a 13°C) que pedem um casaquinho leve, e tardes amenas e ensolaradas (18°C a 24°C) perfeitas para caminhar sem suar e sem cansaço térmico. Clima ideal para <strong>Dona Izabel (83a)</strong>.
+        </div>
+      </div>
+
+      <div class="card" style="border-left: 4px solid #f59e0b; padding: 16px;">
+        <div style="font-size: 24px; margin-bottom: 6px;">🌷</div>
+        <div style="font-weight: 700; color: #b45309; font-size: 15px; margin-bottom: 4px;">Cidades e Parques no Auge da Floração</div>
+        <div style="font-size: 13px; color: #475569; line-height: 1.5;">
+          Jardins de Luxemburgo, Jardins das Tulherias, o pátio de Versalhes, as margens do Rio Arno em Florença e as colinas da Úmbria em Assis estarão repletos de tulipas, rosas, cerejeiras e glicínias floridas.
+        </div>
+      </div>
+    </div>
+
+    <!-- Detalhamento Cidade por Cidade -->
+    <div class="card" style="margin-bottom: 24px;">
+      <div class="card-title">📍 Previsão Climática Detalhada por Base da Viagem</div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin-top: 14px;">
+        
+        <!-- Paris -->
+        <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+            <div style="font-weight: 700; color: #1e3a8a; font-size: 16px;">🇫🇷 Paris & Versalhes</div>
+            <span class="pill pill-blue">21 a 26/04</span>
+          </div>
+          <div style="display: flex; gap: 12px; margin-bottom: 12px; align-items: center;">
+            <div style="background: white; border: 1px solid #cbd5e1; border-radius: 8px; padding: 8px 12px; text-align: center; min-width: 90px;">
+              <div style="font-size: 11px; color: #64748b;">Mín / Máx</div>
+              <div style="font-weight: 800; font-size: 16px; color: #0284c7;">8°C / 18°C</div>
+            </div>
+            <div style="font-size: 12px; color: #475569;">
+              <div>🌧️ <strong>Chuva:</strong> 25% (chuviscos rápidos de primavera, <em>giboulées</em>)</div>
+              <div>☀️ <strong>Sol:</strong> 06h45 às 20h50 (~14h de luz)</div>
+            </div>
+          </div>
+          <div style="font-size: 13px; color: #334155; line-height: 1.5; background: white; border-radius: 6px; padding: 10px; border: 1px solid #e2e8f0;">
+            <div>🧣 <strong>Sensação & Roupa:</strong> Manhãs e noites frescas pedem casaco corta-vento ou trench coat com malha fina por baixo. Ventinho gelado no cruzeiro do Rio Sena e no topo de Montmartre (levar pashmina/echarpe no pescoço). À tarde sob sol, fica super agradável para caminhar com camisa de manga longa ou camiseta + cardigã.</div>
+          </div>
+        </div>
+
+        <!-- Milão -->
+        <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+            <div style="font-weight: 700; color: #1e3a8a; font-size: 16px;">🇮🇹 Milão & Lombardia</div>
+            <span class="pill pill-green">26 a 28/04</span>
+          </div>
+          <div style="display: flex; gap: 12px; margin-bottom: 12px; align-items: center;">
+            <div style="background: white; border: 1px solid #cbd5e1; border-radius: 8px; padding: 8px 12px; text-align: center; min-width: 90px;">
+              <div style="font-size: 11px; color: #64748b;">Mín / Máx</div>
+              <div style="font-weight: 800; font-size: 16px; color: #10b981;">10°C / 20°C</div>
+            </div>
+            <div style="font-size: 12px; color: #475569;">
+              <div>🌧️ <strong>Chuva:</strong> 25% a 30% (clima continental ameno)</div>
+              <div>☀️ <strong>Sol:</strong> 06h20 às 20h25 (~14h de luz)</div>
+            </div>
+          </div>
+          <div style="font-size: 13px; color: #334155; line-height: 1.5; background: white; border-radius: 6px; padding: 10px; border: 1px solid #e2e8f0;">
+            <div>🧥 <strong>Sensação & Roupa:</strong> Clima muito agradável na planície do norte da Itália. Uma jaqueta leve ou blazer atende bem pela manhã. <em>Atenção para o Duomo de Milão:</em> regra rigorosa de ombros e joelhos cobertos para entrar na catedral!</div>
+          </div>
+        </div>
+
+        <!-- Florença -->
+        <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+            <div style="font-weight: 700; color: #1e3a8a; font-size: 16px;">🇮🇹 Florença & Toscana</div>
+            <span class="pill pill-purple">28/04 a 01/05</span>
+          </div>
+          <div style="display: flex; gap: 12px; margin-bottom: 12px; align-items: center;">
+            <div style="background: white; border: 1px solid #cbd5e1; border-radius: 8px; padding: 8px 12px; text-align: center; min-width: 90px;">
+              <div style="font-size: 11px; color: #64748b;">Mín / Máx</div>
+              <div style="font-weight: 800; font-size: 16px; color: #8b5cf6;">11°C / 22°C</div>
+            </div>
+            <div style="font-size: 12px; color: #475569;">
+              <div>🌧️ <strong>Chuva:</strong> 20% (predominância de dias ensolarados)</div>
+              <div>☀️ <strong>Sol:</strong> 06h15 às 20h20 (~14h de luz)</div>
+            </div>
+          </div>
+          <div style="font-size: 13px; color: #334155; line-height: 1.5; background: white; border-radius: 6px; padding: 10px; border: 1px solid #e2e8f0;">
+            <div>🕶️ <strong>Sensação & Roupa:</strong> O sol toscano aquece muito bem as tardes (sensação de 22°C a 23°C deliciosa). Roupas confortáveis de meia-estação. À noite na Ponte Vecchio esfria para uns 13°C, pedindo casaco leve ou suéter.</div>
+          </div>
+        </div>
+
+        <!-- Orvieto e Assis -->
+        <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+            <div style="font-weight: 700; color: #1e3a8a; font-size: 16px;">🇮🇹 Orvieto & Assis (Colinas da Úmbria)</div>
+            <span class="pill pill-yellow">01/05 e Bate-volta</span>
+          </div>
+          <div style="display: flex; gap: 12px; margin-bottom: 12px; align-items: center;">
+            <div style="background: white; border: 1px solid #cbd5e1; border-radius: 8px; padding: 8px 12px; text-align: center; min-width: 90px;">
+              <div style="font-size: 11px; color: #64748b;">Mín / Máx</div>
+              <div style="font-weight: 800; font-size: 16px; color: #d97706;">10°C / 21°C</div>
+            </div>
+            <div style="font-size: 12px; color: #475569;">
+              <div>🌧️ <strong>Chuva:</strong> 15% a 20% (ar puro de montanha)</div>
+              <div>☀️ <strong>Sol:</strong> Céu límpido com brisa nas colinas</div>
+            </div>
+          </div>
+          <div style="font-size: 13px; color: #334155; line-height: 1.5; background: white; border-radius: 6px; padding: 10px; border: 1px solid #e2e8f0;">
+            <div>👟 <strong>Sensação & Roupa:</strong> Cidades medievais no alto de falésias e montes de pedra. Há brisa constante, então um agasalho corta-vento leve é ótimo. <em>Calçado com solado de borracha aderente é essencial</em> para caminhar com firmeza nas pedras históricas.</div>
+          </div>
+        </div>
+
+        <!-- Roma e Vaticano -->
+        <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+            <div style="font-weight: 700; color: #1e3a8a; font-size: 16px;">🇮🇹 Roma & Vaticano</div>
+            <span class="pill" style="background: #fef08a; color: #854d0e; font-weight: 700;">01 a 06/05</span>
+          </div>
+          <div style="display: flex; gap: 12px; margin-bottom: 12px; align-items: center;">
+            <div style="background: white; border: 1px solid #cbd5e1; border-radius: 8px; padding: 8px 12px; text-align: center; min-width: 90px;">
+              <div style="font-size: 11px; color: #64748b;">Mín / Máx</div>
+              <div style="font-weight: 800; font-size: 16px; color: #ea580c;">13°C / 24°C</div>
+            </div>
+            <div style="font-size: 12px; color: #475569;">
+              <div>🌧️ <strong>Chuva:</strong> 15% (dias predominantemente secos e azuis)</div>
+              <div>☀️ <strong>Sol:</strong> 06h05 às 20h25 (~14h20 de sol forte)</div>
+            </div>
+          </div>
+          <div style="font-size: 13px; color: #334155; line-height: 1.5; background: white; border-radius: 6px; padding: 10px; border: 1px solid #e2e8f0;">
+            <div>☀️ <strong>Sensação & Roupa:</strong> A cidade mais quente da viagem! Tardes de sol forte com sensação de quase-verão mediterrâneo (ótimo para vestidos longos, camisas de linho/algodão e óculos de sol). Para a <strong>Audiência Papal (05/05)</strong> na Praça de São Pedro a céu aberto: levar chapéu com aba ou sombrinha e protetor solar!</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Tabela Resumo Rápida -->
+    <div class="card" style="margin-bottom: 24px;">
+      <div class="card-title">📊 Comparativo Rápido do Clima ao Longo da Viagem</div>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Destino</th>
+              <th>Datas</th>
+              <th class="text-center">Mínima Média</th>
+              <th class="text-center">Máxima Média</th>
+              <th class="text-center">Chuva</th>
+              <th>Sensação Térmica</th>
+              <th>Vestimenta Recomendada</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="font-bold">Paris & Versalhes</td>
+              <td>21 a 26/04</td>
+              <td class="text-center" style="color: #0284c7; font-weight: 700;">8°C</td>
+              <td class="text-center" style="color: #d97706; font-weight: 700;">18°C</td>
+              <td class="text-center">Garoas rápidas</td>
+              <td>Fresco matinal / Ameno tarde</td>
+              <td>3 camadas (blusa + suéter + trench coat/corta-vento) + echarpe</td>
+            </tr>
+            <tr>
+              <td class="font-bold">Milão</td>
+              <td>26 a 28/04</td>
+              <td class="text-center" style="color: #0284c7; font-weight: 700;">10°C</td>
+              <td class="text-center" style="color: #d97706; font-weight: 700;">20°C</td>
+              <td class="text-center">Baixa a moderada</td>
+              <td>Ameno e agradável</td>
+              <td>Jaqueta leve + calça confortável + ombros cobertos no Duomo</td>
+            </tr>
+            <tr>
+              <td class="font-bold">Florença & Toscana</td>
+              <td>28/04 a 01/05</td>
+              <td class="text-center" style="color: #0284c7; font-weight: 700;">11°C</td>
+              <td class="text-center" style="color: #d97706; font-weight: 700;">22°C</td>
+              <td class="text-center">Muito baixa</td>
+              <td>Tarde quentinha com sol</td>
+              <td>Roupas leves de meia-estação + agasalho leve para a noite</td>
+            </tr>
+            <tr>
+              <td class="font-bold">Orvieto & Assis</td>
+              <td>01/05 e Bate-volta</td>
+              <td class="text-center" style="color: #0284c7; font-weight: 700;">10°C</td>
+              <td class="text-center" style="color: #d97706; font-weight: 700;">21°C</td>
+              <td class="text-center">Baixa</td>
+              <td>Brisa fresca nas colinas</td>
+              <td>Tênis anti-derrapante para calçamento de pedra + casaco corta-vento</td>
+            </tr>
+            <tr>
+              <td class="font-bold">Roma & Vaticano</td>
+              <td>01 a 06/05</td>
+              <td class="text-center" style="color: #0284c7; font-weight: 700;">13°C</td>
+              <td class="text-center" style="color: #ea580c; font-weight: 700;">24°C</td>
+              <td class="text-center">Mínima</td>
+              <td>Sol mediterrâneo e calor ameno</td>
+              <td>Roupas leves + chapéu/óculos + echarpe para cobrir ombros nas igrejas</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Guia Prático de Mala e Dicas Especiais -->
+    <div class="grid-2">
+      <!-- O Segredo das 3 Camadas -->
+      <div class="card">
+        <div class="card-title">🧥 Como Montar a Mala: O Segredo da "Cebola" (3 Camadas)</div>
+        <div style="font-size: 13px; color: #475569; line-height: 1.6; display: flex; flex-direction: column; gap: 12px;">
+          <div style="background: #f8fafc; border-left: 3px solid #3b82f6; padding: 10px 14px; border-radius: 4px;">
+            <strong>1ª Camada (Base - Em contato com o corpo):</strong><br>
+            Camisetas de algodão ou blusas respiráveis de manga curta e manga longa. São fáceis de lavar e confortáveis durante as tardes mais quentes.
+          </div>
+          <div style="background: #f8fafc; border-left: 3px solid #10b981; padding: 10px 14px; border-radius: 4px;">
+            <strong>2ª Camada (Isolamento Térmico):</strong><br>
+            Cardigã de lã fina, suéter leve, malha de tricot ou moletom elegante com zíper frontal. Fácil de colocar de manhã e tirar ao meio-dia quando esquentar.
+          </div>
+          <div style="background: #f8fafc; border-left: 3px solid #f59e0b; padding: 10px 14px; border-radius: 4px;">
+            <strong>3ª Camada (Proteção Externa):</strong><br>
+            Casaco corta-vento impermeável, jaqueta acolchoada leve (estilo *Ultralight Down*) ou trench coat. Protege do vento no Rio Sena, no topo de Montmartre e na colina de Assis.
+          </div>
+          <div style="background: #fffbeb; border: 1px solid #fde68a; border-radius: 6px; padding: 10px 14px; color: #92400e;">
+            ⚠️ <strong>Regra Sagrada do Vaticano e Basílicas Italianas:</strong><br>
+            É estritamente proibido entrar com ombros ou joelhos à mostra (em São Pedro, Duomo de Milão, Santa Maria Maior e basílicas de Assis).<br>
+            💡 <em>Dica de ouro:</em> Tenha sempre uma <strong>echarpe ou pashmina leve dobrada na bolsa</strong> para cobrir os ombros rapidamente ao entrar nas igrejas.
+          </div>
+        </div>
+      </div>
+
+      <!-- Cuidados com Dona Izabel e Itens na Mochila -->
+      <div class="card">
+        <div class="card-title">🧓 Cuidados com Dona Izabel (83 anos) & Mochila Diária</div>
+        <div style="font-size: 13px; color: #475569; line-height: 1.6; display: flex; flex-direction: column; gap: 12px;">
+          <div style="background: #fdf2f8; border-left: 3px solid #db2777; padding: 10px 14px; border-radius: 4px;">
+            <strong>Conforto Térmico para Dona Izabel:</strong><br>
+            Pessoas idosas sentem mais a transição da manhã fresca (8°C a 10°C) para o calor da tarde (18°C a 24°C). Recomenda-se jaqueta com zíper de abertura fácil e uma mantinha leve ou pashmina nos ombros durante o cruzeiro no Sena e no trem.
+          </div>
+          <div style="background: #f0fdf4; border-left: 3px solid #16a34a; padding: 10px 14px; border-radius: 4px;">
+            <strong>👟 Calçados — Não Estreie Tênis Novo na Viagem:</strong><br>
+            Levar <strong>2 pares de tênis confortáveis e já amaciados</strong> com excelente amortecimento. As cidades históricas europeias têm calçamento de paralelepípedo irregular.
+          </div>
+          <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; padding: 10px 14px;">
+            <strong>🎒 O que Levar na Mochila de Passeio Diária:</strong><br>
+            • Guarda-chuva compacto ou capinha dobrável impermeável;<br>
+            • Óculos de sol e protetor solar (especialmente para a Praça de São Pedro e jardins de Versalhes);<br>
+            • Garrafinha reutilizável de água (Paris e Roma têm fontes públicas históricas de água potável geladíssima e gratuita a cada esquina!);<br>
+            • Carregador portátil (Power Bank) para celulares;<br>
+            • Adaptador de tomada europeu (padrão 2 pinos redondos, Tipo C/F/L);<br>
+            • Chapéu ou sombrinha leve para Dona Izabel na Audiência Papal a céu aberto.
+          </div>
+        </div>
       </div>
     </div>
 
